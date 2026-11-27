@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#596266"/><stop offset="1" stop-color="#252f34"/></linearGradient>
+    <linearGradient id="steel" x2="1"><stop stop-color="#859096"/><stop offset=".5" stop-color="#e2e1d9"/><stop offset="1" stop-color="#7c888e"/></linearGradient>
+    <pattern id="brick" width="120" height="62" patternUnits="userSpaceOnUse"><path d="M0 0h120M0 31h120M60 0v31M0 31v31" fill="none" stroke="#e4ddd0" stroke-opacity=".1" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/><rect width="900" height="600" fill="url(#brick)"/>
+  <path d="M0 500h900" stroke="#c9b17c" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M202 492V115h496v377" fill="#152229" stroke="url(#steel)" stroke-width="12"/>
+  <path d="M237 465V151h426v314z" fill="#304049" stroke="url(#steel)" stroke-width="8"/>
+  <path d="M450 151v314M237 307h426" stroke="url(#steel)" stroke-width="8"/>
+  <g fill="none" stroke="#d7d9d4" stroke-width="5">
+    <path d="M267 172v273M310 172v273M353 172v273M396 172v273"/>
+    <path d="M504 172v273M547 172v273M590 172v273M633 172v273"/>
+    <path d="M250 213h184M250 255h184M250 358h184M250 400h184"/>
+    <path d="M466 213h184M466 255h184M466 358h184M466 400h184"/>
+  </g>
+  <path d="M185 112h530M185 493h530" stroke="#d1b77f" stroke-width="3"/>
+  <path d="M173 115h22M703 115h22M173 492h22M703 492h22" stroke="#d1b77f" stroke-width="7"/>
+</svg>

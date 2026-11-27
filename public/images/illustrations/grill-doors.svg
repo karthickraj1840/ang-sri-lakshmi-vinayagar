@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#465158"/><stop offset="1" stop-color="#1b252b"/></linearGradient>
+    <linearGradient id="metal" x2="1"><stop stop-color="#7f8c91"/><stop offset=".5" stop-color="#e0e1dc"/><stop offset="1" stop-color="#7d898e"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/><rect width="900" height="600" fill="url(#grid)"/>
+  <path d="M0 500h900" stroke="#c7ad78" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M225 510V76h454v434" fill="#141e24" stroke="url(#metal)" stroke-width="12"/>
+  <path d="M260 477V112h384v365z" fill="#253138" stroke="url(#metal)" stroke-width="7"/>
+  <path d="M278 135h348M278 450h348" stroke="#c7ad78" stroke-width="4"/>
+  <g stroke="url(#metal)" stroke-width="7">
+    <path d="M297 141v303M341 141v303M385 141v303M429 141v303M473 141v303M517 141v303M561 141v303M605 141v303"/>
+    <path d="m297 205 44 45-44 45-44-45zM385 205l44 45-44 45-44-45zM473 205l44 45-44 45-44-45zM561 205l44 45-44 45-44-45z"/>
+    <path d="m341 302 44 45-44 45-44-45zM429 302l44 45-44 45-44-45zM517 302l44 45-44 45-44-45z"/>
+  </g>
+  <path d="M634 285h-24" stroke="#d2b77e" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="623" cy="285" r="11" fill="none" stroke="#d2b77e" stroke-width="4"/>
+  <path d="M242 88h420" stroke="#d2b77e" stroke-width="3" opacity=".7"/>
+</svg>

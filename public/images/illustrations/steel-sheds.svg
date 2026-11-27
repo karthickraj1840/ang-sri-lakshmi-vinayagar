@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#54616a"/><stop offset=".62" stop-color="#29343a"/><stop offset="1" stop-color="#1c252a"/></linearGradient>
+    <linearGradient id="steel" x2="1"><stop stop-color="#79878e"/><stop offset=".48" stop-color="#d7d9d6"/><stop offset="1" stop-color="#76848a"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/><rect width="900" height="600" fill="url(#grid)"/>
+  <path d="M0 505h900" stroke="#cfb77f" stroke-opacity=".6" stroke-width="2"/>
+  <path d="m110 185 338-99 344 99-340 117z" fill="#38474e" stroke="url(#steel)" stroke-width="10"/>
+  <path d="m125 190 326 107 326-107M448 292v195M207 216v271M694 216v271" fill="none" stroke="url(#steel)" stroke-width="9"/>
+  <path d="m174 174 273 88M259 147l267 88M344 121l265 87M431 96l260 86" stroke="#d1b77f" stroke-width="4" opacity=".9"/>
+  <path d="M207 487h488M110 185l-13 25M792 185l13 25" stroke="url(#steel)" stroke-width="8"/>
+  <path d="M183 487v-154l79 26v128M612 487V359l82-27v155" fill="#1c282e" stroke="url(#steel)" stroke-width="6"/>
+  <path d="M0 505h900" stroke="#d1b77f" stroke-width="3"/>
+</svg>
